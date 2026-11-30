@@ -21,6 +21,8 @@ Module.register("MMM-WeatherCards", {
   },
 
   start: function () {
+    this.suspend();
+    this.config.updateInterval = Math.max(60000, Number(this.config.updateInterval) || 900000);
     this.config.hourlyCount = Math.max(
       1,
       Math.min(24, Math.floor(Number(this.config.hourlyCount) || 6)),
@@ -186,7 +188,7 @@ Module.register("MMM-WeatherCards", {
   conditionIcon: function (code, day, cls) {
     var svg = this.svg("wd-svg " + (cls || ""));
     var c = Number(code);
-    var daytime = day !== 0;
+    var daytime = Number(day) !== 0;
     var rainy =
       [51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99].indexOf(
         c,
@@ -369,7 +371,8 @@ Module.register("MMM-WeatherCards", {
       if (c === 2) return "Partly Cloudy";
     }
     if (c === 0) return "Sunny";
-    if (c <= 2) return "Mostly Sunny";
+    if (c === 1) return "Mostly Sunny";
+    if (c === 2) return "Partly Cloudy";
     if (c === 3) return "Cloudy";
     if (c === 45 || c === 48) return "Foggy";
     if ([51, 53, 55, 56, 57].indexOf(c) !== -1) return "Drizzle";

@@ -1221,3 +1221,11 @@
   color: #b8cce6;
   text-align: right;
 }
+
+.MMM-WeatherCards { container-type:inline-size; contain-intrinsic-inline-size:480px; }
+@container (max-width:420px) {
+ .MMM-WeatherCards .wd-main-card .wd-conditions { gap:8px !important; }
+ .MMM-WeatherCards .wd-hourly-grid { grid-template-columns:repeat(3,minmax(0,1fr)) !important; }
+ .MMM-WeatherCards .wd-forecast-list.wd-forecast-columns { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+ .MMM-WeatherCards .wd-extras { grid-template-columns:minmax(0,1fr) !important; }
+}

@@ -23,3 +23,8 @@ calendar fitting is outside these custom packages. Live provider availability,
 current usage quotas and content terms were not verified; see ATTRIBUTION.md
 where applicable. At the time of local preparation, no public repository,
 announcement, release, production change or device restart was made. Publication does not change the verification limits above.
+
+## 0.2.0 validation — 2026-11-30
+
+Node.js 24.22.0: existing regressions, focused update regressions, JavaScript syntax and JSON examples checked locally. Synthetic local Chrome rendering checked; no production APIs, screenshots, wallpaper assets or calendar data used. Privacy review uses full outgoing diffs plus targeted secret/private-identifier scanning. MIT and upstream license files are unchanged. Physical-display testing was not performed; no production installation or restart is included.
+Responsive synthetic rendering: 240, 420 and 1000px regions; no horizontal page overflow or browser errors.

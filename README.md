@@ -85,3 +85,7 @@ The custom package code is MIT-licensed under module contributors; see
 optional device services or upstream module implementation is bundled.
 MagicMirror is a separate dependency. See [ATTRIBUTION.md](ATTRIBUTION.md) for
 artwork and external data notes.
+
+## 0.2.0 update
+
+Regions at or below 420px use three hourly columns and two daily columns. Configured counts still determine how many entries render; wide-region layout remains intact. Partly cloudy daytime descriptions now match the weather code. Repeated startup clears the previous timer and API polling has a one-minute minimum (15-minute default). Independent forecast/air failures, configurable units, attribution and key-free standalone operation remain unchanged.
